@@ -30,6 +30,9 @@ services:
       - "--certificatesresolvers.letsencrypt.acme.dnschallenge.provider=ionos"
       - "--certificatesresolvers.letsencrypt.acme.email=f.thomale@gmail.com"
       - "--certificatesresolvers.letsencrypt.acme.storage=/acme.json"
+      - "--certificatesresolvers.letstls.acme.tlschallenge=true"
+      - "--certificatesresolvers.letstls.acme.email=f.thomale@gmail.com"
+      - "--certificatesresolvers.letstls.acme.storage=/acme.json"
     ports:
       - "80:80"
       - "443:443"
